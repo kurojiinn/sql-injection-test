@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Уязвимый Вход</title>
+</head>
+<body>
+<h2>Уязвимая форма входа</h2>
+<form method="POST" action="/login">
+    <label for="username">Имя пользователя:</label>
+    <input type="text" id="username" name="username"><br><br>
+    <label for="password">Пароль:</label>
+    <input type="password" id="password" name="password"><br><br>
+    <button type="submit">Войти</button>
+</form>
+{{if .Message}}
+<p style="color: red;">Сообщение: {{.Message}}</p>
+{{end}}
+</body>
+</html>
