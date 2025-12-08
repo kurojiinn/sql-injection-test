@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+</head>
+<body>
+<h2>Вход в Систему (SQLi Защищен)</h2>
+<form method="POST" action="/login">
+    <label for="username">Имя пользователя:</label>
+    <input type="text" id="username" name="username"><br><br>
+    <label for="password">Пароль:</label>
+    <input type="password" id="password" name="password"><br><br>
+    <button type="submit">Войти</button>
+</form>
+{{if .Message}}
+<p style="color: blue;">Сообщение: {{.Message}}</p>
+{{end}}
+<hr>
+<p>Тестовые данные: admin/super_secret_password и user_a/password123</p>
+<p>Профили: <a href="/profile">Профиль</a> | <a href="/admin">Админ Панель</a></p>
+</body>
+</html>
